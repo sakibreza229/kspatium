@@ -3,21 +3,22 @@
     "KPlugin": {
         "Authors": [
             {
+                "Email": "sakibreza229@gmail.com",
                 "Name": "Sakib Reza"
             }
         ],
         "Category": "Windows and Tasks",
-        "Description": "GNOME-like virtual desktops switcher for Plasma 6",
+        "Description": "Minimalist virtual desktops switcher for Plasma 6",
         "EnabledByDefault": true,
         "Icon": "preferences-desktop-virtual",
-        "Id": "org.kde.plasma.knomeworkspaces",
+        "Id": "org.sakibreza229.kspatium",
         "License": "GPL-3.0+",
-        "Name": "Knome Workspace Switcher",
+        "Name": "Kspatium",
         "ServiceTypes": [
             "Plasma/Applet"
         ],
-        "Version": "2.3",
-        "Website": "https://github.com/sakibreza229/knome-workspaces-switcher"
+        "Version": "3.0",
+        "Website": "https://github.com/sakibreza229/kspatium"
     },
     "X-Plasma-API-Minimum-Version": "6.0",
     "X-Plasma-Provides": [
@@ -30,7 +31,8 @@
         "workspace",
         "switcher",
         "desktop",
-        "grid",
-        "gnome"
+        "kspatium",
+        "spaces",
+        "minimal"
     ]
 }

@@ -38,16 +38,14 @@ Examples of unacceptable behavior include:
 
 ## Enforcement Responsibilities
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-**github.com/sakibreza229**.
-All complaints will be reviewed and investigated promptly and fairly.
+Community leaders are responsible for clarifying and enforcing our standards of
+acceptable behavior and will take appropriate and fair corrective action in response
+to any behavior that they deem inappropriate, threatening, offensive, or harmful.
 
-For content posted on GitHub (issues, comments, discussions), you can also use
-GitHub's **Report content** option from the "..." menu on the item.
-
-All community leaders are obligated to respect the privacy and security of the
-reporter of any incident.
+Community leaders have the right and responsibility to remove, edit, or reject
+comments, commits, code, wiki edits, issues, and other contributions that are not
+aligned to this Code of Conduct, and will communicate reasons for moderation
+decisions when appropriate.
 
 ## Scope
 
@@ -61,8 +59,11 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-https://github.com/sakibreza229/.
+**sakibreza229@gmail.com** or via [GitHub](https://github.com/sakibreza229/).
 All complaints will be reviewed and investigated promptly and fairly.
+
+For content posted on GitHub (issues, comments, discussions), you can also use
+GitHub's **Report content** option from the "..." menu on the item.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.
